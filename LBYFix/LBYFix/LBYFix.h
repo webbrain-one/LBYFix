@@ -9,9 +9,9 @@
 #import <Foundation/Foundation.h>
 
 typedef NS_OPTIONS(NSUInteger, LBYFixOptions) {
-    LBYFixOptionsBefore     = 0,    // Called before the original implementation
+    LBYFixOptionsAfter      = 0,    // Called after the original implementation
     LBYFixOptionsInstead    = 1,    // Called replace the original implementation
-    LBYFixOptionsAfter      = 2,    // Called after the original implementation
+    LBYFixOptionsBefore     = 2,    // Called before the original implementation
 };
 
 @interface LBYFix : NSObject
